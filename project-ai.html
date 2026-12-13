@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Saya</title>
+<link rel="icon" href="logo-portofolio.jpg">
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    body{
+        font-family:'Segoe UI', sans-serif;
+        background: #0f172a;
+        color:white;
+        line-height:1.6;
+    }
+
+    /* Navbar */
+    nav{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:20px 10%;
+        background:rgba(255,255,255,0.05);
+        backdrop-filter:blur(10px);
+        position:sticky;
+        top:0;
+    }
+
+    .logo{
+        font-size:1.5rem;
+        font-weight:bold;
+        color:#38bdf8;
+    }
+
+    nav ul{
+        display:flex;
+        list-style:none;
+        gap:20px;
+    }
+
+    nav a{
+        text-decoration:none;
+        color:white;
+        transition:0.3s;
+    }
+
+    nav a:hover{
+        color:#38bdf8;
+    }
+
+    /* Hero */
+    .hero{
+        min-height:90vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        flex-direction:column;
+        padding:20px;
+    }
+
+    .hero img{
+        width:180px;
+        height:180px;
+        object-fit:cover;
+        border-radius:50%;
+        border:4px solid #38bdf8;
+        margin-bottom:20px;
+    }
+
+    .hero h1{
+        font-size:3rem;
+        margin-bottom:10px;
+    }
+
+    .hero span{
+        color:#38bdf8;
+    }
+
+    .hero p{
+        max-width:600px;
+        margin-bottom:25px;
+        color:#cbd5e1;
+    }
+
+    .btn{
+        display:inline-block;
+        padding:12px 25px;
+        background:#38bdf8;
+        color:white;
+        border-radius:30px;
+        text-decoration:none;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        transform:translateY(-3px);
+        background:#0ea5e9;
+    }
+
+    /* Section */
+    section{
+        padding:80px 10%;
+    }
+
+    .title{
+        text-align:center;
+        font-size:2rem;
+        margin-bottom:40px;
+        color:#38bdf8;
+    }
+
+    /* Skill */
+    .skills{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+        gap:20px;
+    }
+
+    .skill-card{
+        background:#1e293b;
+        padding:25px;
+        border-radius:15px;
+        text-align:center;
+        transition:0.3s;
+    }
+
+    .skill-card:hover{
+        transform:translateY(-5px);
+    }
+
+    /* Project */
+    .projects{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+        gap:20px;
+    }
+
+    .project-card{
+        background:#1e293b;
+        border-radius:15px;
+        overflow:hidden;
+    }
+
+    .project-card img{
+        width:100%;
+    }
+
+    .project-content{
+        padding:20px;
+    }
+
+    /* Footer */
+    footer{
+        text-align:center;
+        padding:30px;
+        background:#020617;
+        color:#94a3b8;
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Portofolio</div>
+
+    <ul>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#skills">Skill</a></li>
+        <li><a href="#project">Proyek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <img src="poto-saya.jpeg" alt="Foto Profil">
+
+    <h1>Halo, Saya <span>Alifian Davin Satria</span></h1>
+
+    <p>
+        Calon Software & Application Developer yang sedang belajar
+        HTML, CSS, JavaScript, dan teknologi web modern.
+    </p>
+
+    <a href="#project" class="btn">Lihat Proyek</a>
+</section>
+
+<section id="about">
+    <h2 class="title">Tentang Saya</h2>
+
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        Saya berusia 21 tahun dan sedang membangun kemampuan dalam
+        pengembangan aplikasi dan website. Saat ini fokus mempelajari
+        HTML, CSS, JavaScript serta membuat proyek untuk mengisi portofolio  <br>
+        Saya juga memiliki pengalaman Kerja di dunia F&B sebagai Floor Captain.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="title">Skill</h2>
+
+    <div class="skills">
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+    </div>
+</section>
+
+<section id="project">
+    <h2 class="title">Proyek Saya</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <div class="project-content">
+                <h3>Game Tebak Angka</h3>
+                <p>
+                    Game sederhana menggunakan JavaScript untuk menebak angka.
+                </p>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-content">
+                <h3>Kalkulator</h3>
+                <p>
+                    Aplikasi kalkulator sederhana berbasis web.
+                </p>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-content">
+                <h3>To-Do List</h3>
+                <p>
+                    Aplikasi pencatat tugas dengan HTML, CSS dan JavaScript.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="title">Kontak</h2>
+
+    <p style="text-align:center">
+        📧 Email: alifiandavinplg222@gmail.com <br>
+        📱 Instagram: alifiandavinn <br>
+    </p>
+</section>
+
+<footer>
+    © 2026 | Dibuat dengan HTML & CSS
+</footer>
+
+</body>
+</html>
